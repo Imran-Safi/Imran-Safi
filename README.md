@@ -10,18 +10,17 @@ done.
 ### Stack
 
 - **Languages:** TypeScript, JavaScript, SQL, Dart
-- **Back end:** NestJS, Node.js, TypeORM, MariaDB / MySQL
+- **Back end:** NestJS, Node.js, TypeORM, PostgreSQL, MariaDB / MySQL
 - **Front end:** React, Vite, Chakra UI, React Hook Form, TanStack Query, Zod
 - **Testing:** Jest, Vitest, Testing Library, Playwright
 - **Tools:** Git, GitHub, Docker
 - **Also:** Flutter
 
-<!--
 ### Projects
 
-Add 2-4 here once they are public, one line each:
-- **[Name](https://github.com/Imran-Safi/repo)** – what it does. Built with ... · [Live demo](https://...)
--->
+- **[Pitch In](https://github.com/Imran-Safi/pitch-in)** – volunteer sign-up for community events. Organizers post
+  events with slots, volunteers sign up, and a row lock in PostgreSQL makes sure a slot is never overbooked.
+  NestJS, PostgreSQL, React, Chakra UI, Zod.
 
 ### Contact
 
