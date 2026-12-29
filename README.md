@@ -22,8 +22,9 @@ done.
   events with slots, volunteers sign up, and a row lock in PostgreSQL makes sure a slot is never overbooked.
   NestJS, PostgreSQL, React, Chakra UI, Zod.
 - **[Valet Desk](https://github.com/Imran-Safi/valet-desk)** – in progress: operations app for valet companies that run
-  several locations, built around the paper claim tickets valets already use. Sign-in with rotating refresh tokens
-  and per-location roles are done; vehicle check-in, key tracking and a live retrieval queue are next. NestJS,
+  several locations, built around the paper claim tickets valets already use. Valets check cars in, park them and
+  find them again from their phones, with per-location roles; PostgreSQL constraints and row locks keep two valets
+  from taking the same ticket or spot at once. Key tracking and a live retrieval queue are next. NestJS,
   PostgreSQL, React, Chakra UI.
 
 ### Contact
